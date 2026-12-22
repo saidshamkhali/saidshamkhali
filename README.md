@@ -1,1 +1,1 @@
-<img SRC="jesus-christ-homer-3d.gif" width="100%" height="100%" alt="Jesus from Homer's Web Page, waving among flying toasters, in 3D" />
+<img SRC="welcome-2-my-page/welcome-2-my-page.gif" width="100%" height="100%" alt="Shapur I, a marble Sasanian king, dancing on a 1990s homepage, in 3D" />
